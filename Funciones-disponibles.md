@@ -1,12 +1,16 @@
 # Funciones disponibles
 
-Las siguientes funciones están tomadas del estándar de C, si bien otras se han modificado ligeramente. Debe tenerse en cuenta que en las siguientes explicaciones *i* significa entero, *d* double, *c* char, *s* cadena de caracteres (*char[]*), y *n* cualquier valor numérico.
+Las siguientes funciones están basadas del estándar de C, si bien otras se han modificado ligeramente. Debe tenerse en cuenta que en las siguientes explicaciones *i* significa entero, *d* double, *c* char, *s* cadena de caracteres (*char[]*), y *n* cualquier valor numérico.
+
+*The following functions are based on the C standard, while others have been slightly adpated. In the next explanations, i means integer, d double, s vector of chars, and n any numeric value.*
 
 * *abs()*
     
     abs(n): **int**
 
     Retorna el valor absoluto de *n*, truncado previamente a entero.
+
+    *Returns the absolute value of n, truncated to an integer.*
 
 ```C
 printf(abs(-42))
@@ -18,6 +22,8 @@ printf(abs(-42))
     atof(s): **double**
 
     Retorna el valor de la cadena *s*, como real.
+
+    *Returns the value of string s, as a real number.*
 
 ```C
 printf(atof("4.2"))
@@ -134,6 +140,11 @@ free(ptr)
 printf(int(42.89))
 > 42
 ```
+* log10():
+    log10(n): double
+
+    
+
 
 Log10.cs
 Log.cs
