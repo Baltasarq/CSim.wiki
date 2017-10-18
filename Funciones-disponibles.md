@@ -8,7 +8,7 @@ Las siguientes funciones están tomadas del estándar de C, si bien otras se han
 
     Retorna el valor absoluto de *n*, truncado previamente a entero.
 
-```
+```C
 printf(abs(-42))
 > 42
 ```
@@ -19,7 +19,7 @@ printf(abs(-42))
 
     Retorna el valor de la cadena *s*, como real.
 
-```
+```C
 printf(atof("4.2"))
 > 4.2
 ```
@@ -30,7 +30,7 @@ printf(atof("4.2"))
 
     Retorna el valor de la cadena *s*, como entero.
 
-```
+```C
 printf(atoi("42"))
 > 42
 ```
@@ -41,7 +41,7 @@ printf(atoi("42"))
 
     Retorna el valor entero inmediatamente mayor que *n*, convertido previamente a double.
 
-```
+```C
 printf(ceil(41.73))
 > 42.0
 ```
@@ -52,7 +52,7 @@ printf(ceil(41.73))
 
     Retorna el valor de *n* convertido a *char*.
 
-```
+```C
 printf(char(42))
 > '*'
 ```
@@ -63,7 +63,7 @@ printf(char(42))
 
     Retorna el valor del coseno de *n*. En radianes.
 
-```
+```C
 printf(cos(3.14))
 > -1.0
 ```
@@ -74,7 +74,7 @@ printf(cos(3.14))
 
     Retorna el valor de *n* convertido a *double*.
 
-```
+```C
 printf(double('*'))
 > 42.0
 ```
@@ -85,7 +85,7 @@ printf(double('*'))
 
     Retorna el valor de **e** elevado a *n*.
 
-```
+```C
 printf(exp(1))
 > 2.72
 ```
@@ -96,17 +96,17 @@ printf(exp(1))
 
     Retorna el valor entero inmediatamente menor que *n*, convertido previamente a double.
 
-```
+```C
 printf(floor(42.73))
 > 42.0
 ```
 * fmod()
 
-    fmod(n1, n2): double
+    fmod(n1, n2): **double**
 
     Retorna el módulo de dividir *n1* entre *n2*.
 
-```
+```C
 printf(fmod(10, 3))
 > 1.0
 ```
@@ -117,7 +117,7 @@ printf(fmod(10, 3))
 
     Devuelve cero, tras eliminar la memoria en la posición *n*.
 
-```
+```C
 int * ptr = malloc(4*sizeof(int));
 > 0x0e
 free(ptr)
@@ -130,7 +130,7 @@ free(ptr)
 
     Retorna el valor de *n* truncado a *int*.
 
-```
+```C
 printf(int(42.89))
 > 42
 ```
