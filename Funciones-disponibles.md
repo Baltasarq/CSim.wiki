@@ -4,7 +4,7 @@ Las siguientes funciones están basadas del estándar de C, si bien otras se han
 
 *The following functions are based on the C standard, while others have been slightly adpated. In the next explanations, i means integer, d double, s vector of chars, and n any numeric value, while v means any value.*
 
-* *abs()*
+* **abs()**
     
     abs(n): **int**
 
@@ -17,7 +17,7 @@ printf(abs(-42))
 > 42
 ```
 
-* *atof()*
+* **atof()**
     
     atof(s): **double**
 
@@ -30,7 +30,7 @@ printf(atof("4.2"))
 > 4.2
 ```
 
-* *atoi()*
+* **atoi()**
     
     atoi(s): **int**
 
@@ -43,7 +43,7 @@ printf(atoi("42"))
 > 42
 ```
 
-* *ceil()*
+* **ceil()**
     
     ceil(n): **double**
 
@@ -56,7 +56,7 @@ printf(ceil(41.73))
 > 42.0
 ```
 
-* *char()*
+* **char()**
     
     char(n): **char**
 
@@ -69,7 +69,7 @@ printf(char(42))
 > '*'
 ```
 
-* cos()
+* **cos()**
     
     cos(n): **double**
 
@@ -82,7 +82,7 @@ printf(cos(3.14))
 > -1.0
 ```
 
-* *double()*
+* **double()**
     
     double(n): **double**
 
@@ -95,7 +95,7 @@ printf(double('*'))
 > 42.0
 ```
 
-* *exp()*
+* **exp()**
     
     exp(n): **double**
 
@@ -108,7 +108,7 @@ printf(exp(1))
 > 2.72
 ```
 
-* *floor()*
+* **floor()**
     
     floor(n): **double**
 
@@ -120,7 +120,7 @@ printf(exp(1))
 printf(floor(42.73))
 > 42.0
 ```
-* fmod()
+* **fmod()**
 
     fmod(n1, n2): **double**
 
@@ -133,7 +133,7 @@ printf(fmod(10, 3))
 > 1.0
 ```
 
-* free()
+* **free()**
 
     free(n)
 
@@ -148,7 +148,7 @@ free(ptr)
 > 0x00
 ```
 
-* *int()*
+* **int()**
     
     int(n): **int**
 
@@ -161,7 +161,7 @@ printf(int(42.89))
 > 42
 ```
 
-* log10():
+* **log10()**
 
     log10(n): **double**
  
@@ -174,7 +174,7 @@ printf(log10(100))
 > 2
 ```
     
-* log():
+* **log()**
 
     log(n): **double**
 
@@ -187,7 +187,7 @@ printf(log(1))
 > 0
 ```
 
-* malloc():
+* **malloc()**
 
     malloc(n): **char \***
 
