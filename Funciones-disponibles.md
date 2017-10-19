@@ -1,6 +1,6 @@
 # Funciones disponibles
 
-Las siguientes funciones están basadas del estándar de C, si bien otras se han modificado ligeramente. Debe tenerse en cuenta que en las siguientes explicaciones *i* significa entero, *d* double, *c* char, *s* cadena de caracteres (*char[]*), y *n* cualquier valor numérico, mientras que *v* significa cualquier valor.
+Las siguientes funciones están basadas del estándar de C, si bien otras se han modificado ligeramente. Debe tenerse en cuenta que en las siguientes explicaciones *i* significa entero, *d* double, *c* char, *s* cadena de caracteres (*char \**), *p* puntero, y *n* cualquier valor numérico, mientras que *v* significa cualquier valor.
 
 *The following functions are based on the C standard, while others have been slightly adpated. In the next explanations, i means integer, d double, s vector of chars, and n any numeric value, while v means any value.*
 
@@ -281,15 +281,166 @@ printf(sqrt(4))
 > 2.0
 ```
 
+* srand():
 
-SRand.cs
-StrCat.cs
-StrCmp.cs
-StrCpy.cs
-StrLen.cs
-Tan.cs
-Time.cs
-TypedMalloc.cs
-TypeOf.cs
-Zero.cs
+    srand(n)
+
+    Inicializa la semilla aleatoria, que emplea *rand()*.
+
+    *Initialises the aleatory seed, used by rand().*
+
+```C
+srand(42)
+> 0x66
+printf(rand())
+> 0.91
+```
+
+* strcat():
+  
+    strcat(s1, s2): **char \***
+
+    Concatena *s2* al final de *s1*, devolviendo *s1*.
+
+    *Concats s2 at the end of s1, returning s1.*
+
+```C
+char * s = malloc(10)
+> 0x42
+strcpy(s, "Hola, ")
+> 0x42: Hola,
+strcat(s, "mundo!")
+> 0x42: Hola, mundo!
+free(s)
+> 0
+```
+
+* strcmp():
+
+    strcmp(s1, s2): **int**
+
+    Compara dos cadenas *s1* y *s2*. Si tienen el mismo contenido, devuelve 0. Si *s1* es más pequeña, o si se ordenaría alfabéticamente antes que *s2*, devuelve un número negativo indeterminado. En otro caso devuelve un número positivo indeterminado.
+
+    *Compares two strings s1 and s2, returning 0 when they have the same contents. When s1 is smaller, or it is ordered before s2, then returns an undetermined negative integer. Otherwise, it returns a positive undetermined integer.
+
+```C
+strcmp("hola", "hola")
+> 0
+strcmp("hola", "adios")
+> 1
+strcmp("adios", "hola")
+> -1
+```
+
+* strcpy():
+
+    strcpy(s1, s2): **char \***
+
+    Copia el contenido de *s2* en la dirección apuntada por *s1*. Retorna *s1*.
+
+    *Copies the contents pointed by s2 in the address pointed by s1, returning s1.*
+
+```C
+char * s = malloc(10)
+> 0x42
+strcpy(s, "Hola, mundo!")
+> 0x42: Hola, mundo!
+free(s)
+> 0
+```
+  
+* strlen():
+
+    strlen(s): **int**
+
+    Retorna el número de caracteres antes del carácter 0 en la cadena apuntada por *s*.
+
+    *Returns the number of characters before character 0 in the string pointed by s.*
+
+```C
+strlen("Hola")
+> 4
+```
+* tan():
+
+    tan(n): **double**
+
+
+    Devuelve el valor tangente de *n*, en radianes.
+
+    *Returns the tangent value of n, in radians.*
+
+```C
+printf(tan(0))
+> 0
+```
+
+* time():
+ 
+    time(): **int**
+
+    Devuelve el número de segundos transcurridos desde el principio del día.
+
+    *Returns the number of seconds from the beginning of today.*
+
+```C
+printf(time())
+> 42
+```
+
+* new:
+
+    new T: **T \***
+    new T[n]: **T \***
+
+    Devuelve memoria reservada para el tipo *T*, o para *n* elementos del tipo *T*. Al contrario que *malloc()*, que siempre retorna *char \**, 'new' devuelve un puntero al tipo requerido.
+
+   *Returns reserved memory for the T type, or for n elements of the T type. In contrast to malloc(), which always returns char *, 'new' always returns a pointer to the requested type.
+
+```C
+int * v = new int[4]
+v[0] = 42
+delete v
+```
+
+* delete:
+
+    delete p
+
+    Libera memoria reservada con *new* o con *malloc()*.
+
+    *Frees memory reserved by 'new' or malloc().*
+
+```C
+int * v = new int[4]
+v[0] = 42
+delete v
+```
+
+* typeof():
+
+    typeof(v): **type_t**
+
+    Devuelve el tipo de una variable o valor literal.
+
+    *Returns the type of a variable or a literal value.*
+
+```C
+printf(typeof(42))
+> int
+```
+
+* zero():
+
+    zero(): **int**
+
+    Devuelve siempre 0.
+
+    *Always returns 0.*
+
+```C
+printf(zero())
+> 0
+```
+
 
