@@ -387,7 +387,7 @@ printf(time())
 > 42
 ```
 
-* **new***
+* **new**
 
     new T: **T \***<br/>
     new T[n]: **T \***
