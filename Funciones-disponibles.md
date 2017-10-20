@@ -202,7 +202,7 @@ s[0] = 'a'
 > 'a'
 ```
 
-* pow:
+* **pow()**
  
     pow(n1, n2): **double**
 
@@ -216,7 +216,7 @@ printf(pow(42, 0))
 > 1
 ```
 
-* printf():
+* **printf()**
 
     printf(v)
 
@@ -229,20 +229,20 @@ printf(42)
 > 42
 ```
 
-* rand():
+* **rand()**
 
     rand(): **double**
 
     Devuelve un valor pseudo-aleatorio entre 0.0 y 1.0.
 
-    *Returns a pseudo-aleatory value in between 0.0 and 1.0.*
+    *Returns a pseudo-aleatory value between 0.0 and 1.0.*
 
 ```C
 printf(rand())
 > 0.42
 ```
 
-* sin():
+* **sin()**
 
     sin(n): **double**
 
@@ -255,7 +255,7 @@ printf(sin(0))
 > 0
 ```
 
-* sizeof():
+* **sizeof()**
 
     sizeof(v): **int**
 
@@ -268,7 +268,7 @@ printf(sizeof(char))
 > 1
 ```
 
-* sqrt():
+* **sqrt()**
   
     sqrt(n): **double**
 
@@ -281,13 +281,13 @@ printf(sqrt(4))
 > 2.0
 ```
 
-* srand():
+* **srand()**
 
     srand(n)
 
     Inicializa la semilla aleatoria, que emplea *rand()*.
 
-    *Initialises the aleatory seed, used by rand().*
+    *Initializes the aleatory seed, used by rand().*
 
 ```C
 srand(42)
@@ -296,7 +296,7 @@ printf(rand())
 > 0.91
 ```
 
-* strcat():
+* **strcat()**
   
     strcat(s1, s2): **char \***
 
@@ -315,13 +315,13 @@ free(s)
 > 0
 ```
 
-* strcmp():
+* **strcmp()**
 
     strcmp(s1, s2): **int**
 
     Compara dos cadenas *s1* y *s2*. Si tienen el mismo contenido, devuelve 0. Si *s1* es más pequeña, o si se ordenaría alfabéticamente antes que *s2*, devuelve un número negativo indeterminado. En otro caso devuelve un número positivo indeterminado.
 
-    *Compares two strings s1 and s2, returning 0 when they have the same contents. When s1 is smaller, or it is ordered before s2, then returns an undetermined negative integer. Otherwise, it returns a positive undetermined integer.
+    *Compares two strings s1 and s2, returning 0 when they have the same contents. When s1 is smaller, or it is ordered before s2, then returns an undetermined negative integer. Otherwise, it returns a positive undetermined integer.*
 
 ```C
 strcmp("hola", "hola")
@@ -332,7 +332,7 @@ strcmp("adios", "hola")
 > -1
 ```
 
-* strcpy():
+* **strcpy()**
 
     strcpy(s1, s2): **char \***
 
@@ -349,7 +349,7 @@ free(s)
 > 0
 ```
   
-* strlen():
+* **strlen()**
 
     strlen(s): **int**
 
@@ -361,10 +361,9 @@ free(s)
 strlen("Hola")
 > 4
 ```
-* tan():
+* **tan()**
 
     tan(n): **double**
-
 
     Devuelve el valor tangente de *n*, en radianes.
 
@@ -375,7 +374,7 @@ printf(tan(0))
 > 0
 ```
 
-* time():
+* **time()**
  
     time(): **int**
 
@@ -388,14 +387,14 @@ printf(time())
 > 42
 ```
 
-* new:
+* **new***
 
     new T: **T \***
     new T[n]: **T \***
 
     Devuelve memoria reservada para el tipo *T*, o para *n* elementos del tipo *T*. Al contrario que *malloc()*, que siempre retorna *char \**, 'new' devuelve un puntero al tipo requerido.
 
-   *Returns reserved memory for the T type, or for n elements of the T type. In contrast to malloc(), which always returns char *, 'new' always returns a pointer to the requested type.
+   *Returns reserved memory for the T type, or for n elements of the T type. In contrast to malloc(), which always returns char *, 'new' always returns a pointer to the requested type.*
 
 ```C
 int * v = new int[4]
@@ -403,7 +402,7 @@ v[0] = 42
 delete v
 ```
 
-* delete:
+* **delete**
 
     delete p
 
@@ -413,11 +412,14 @@ delete v
 
 ```C
 int * v = new int[4]
+> 0x8
 v[0] = 42
+> 42
 delete v
+> 0
 ```
 
-* typeof():
+* **typeof()**
 
     typeof(v): **type_t**
 
@@ -430,7 +432,7 @@ printf(typeof(42))
 > int
 ```
 
-* zero():
+* **zero()**
 
     zero(): **int**
 
