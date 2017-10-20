@@ -2,4 +2,4 @@
 
 [[Tipos]] *([[Types|Tipos]])*
 
-[[Funciones-disponibles]] *([[Functions|Funciones-disponibles]])*
+[[Funciones disponibles|Funciones-disponibles]] *([[Functions|Funciones-disponibles]])*
