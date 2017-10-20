@@ -1,3 +1,3 @@
-[[Ppal|Home]] *([[Home]])*<br/>
-[[Tipos]] *([[Types|Tipos]])*<br/>
-[[Funciones disponibles|Funciones-disponibles]] *([[Functions|Funciones-disponibles]])*<br/>
+[[Ppal|Home]] *([[home]])*<br/>
+[[Tipos]] *([[types|Tipos]])*<br/>
+[[Funciones|Funciones-disponibles]] *([[functions|Funciones-disponibles]])*<br/>
