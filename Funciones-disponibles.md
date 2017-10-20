@@ -389,7 +389,7 @@ printf(time())
 
 * **new***
 
-    new T: **T \***
+    new T: **T \***<br/>
     new T[n]: **T \***
 
     Devuelve memoria reservada para el tipo *T*, o para *n* elementos del tipo *T*. Al contrario que *malloc()*, que siempre retorna *char \**, 'new' devuelve un puntero al tipo requerido.
