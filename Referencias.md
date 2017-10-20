@@ -44,3 +44,21 @@ refd = i + 1
 printf(d)
 > 43.0
 ```
+
+## Referencia a una referencia
+```C
+int i = 42
+> 0x4: 42
+int &refi = i
+> 0x4: 42
+printf(refi)
+> 42
+int &refi2 = refi
+> 0x4: 42
+printf(refi2)
+> 42
+refi = refi2 + 1
+> 43
+printf(i)
+> 43
+```
