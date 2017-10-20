@@ -42,7 +42,7 @@ strcpy(s, "hello!")
 s[0] = 'H'
 > 'H'
 printf(s)
-> 0x8: "Hello"
+> 0x8: "Hello!"
 free(s)
 > 0
 ```
