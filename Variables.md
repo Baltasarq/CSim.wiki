@@ -33,12 +33,14 @@ printf(pi)
 
 # Cadenas de caracteres
 ```C
-printf("hello!")
-> 0xffffffff: "hello!"
+printf("Hello!")
+> 0xffffffff: "Hello!"
 char * s = malloc(10)
 > 0x8
-strcpy(s, "Hello!")
+strcpy(s, "hello!")
 > 0x8
+s[0] = 'H'
+> 'H'
 printf(s)
 > 0x8: "Hello"
 free(s)
