@@ -212,21 +212,24 @@ s[0] = 'a'
     *Returns n1 to the n2-th power.*
 
 ```C
-printf(pow(42, 0))
+pow(42, 0)
 > 1
 ```
 
-* **printf()**
+* **sprintf()**
 
-    printf(v)
+    sprintf(s, v...)
+    sprintf(v)
 
-    Muestra el valor v en pantalla.
+    Convierte el valor dado *v* en una cadena, según el formato dado en *s*, si es dado.
 
-    *Shows the value of v on screen.*
+    *Converts the value of v in a string, following the format given in s, provided its given.*
 
 ```C
-printf(42)
-> 42
+sprintf(42)
+> "42"
+sprintf("%d: el sentido de la vida, de todo...", 42)
+> "42: el sentido de la vida, de todo..."
 ```
 
 * **rand()**
