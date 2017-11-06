@@ -13,7 +13,7 @@ Las siguientes funciones están basadas del estándar de C, si bien otras se han
     *Returns the absolute value of n, truncated to an integer.*
 
 ```C
-printf(abs(-42))
+abs(-42)
 > 42
 ```
 
@@ -26,8 +26,8 @@ printf(abs(-42))
     *Returns the value of string s, as a real number.*
 
 ```C
-printf(atof("4.2"))
-> 4.2
+sprintf(atof("4.2"))
+> "4.2"
 ```
 
 * **atoi()**
@@ -39,8 +39,8 @@ printf(atof("4.2"))
     *Returns the value of string s, as a real number.*
 
 ```C
-printf(atoi("42"))
-> 42
+sprintf(atoi("42"))
+> "42"
 ```
 
 * **ceil()**
@@ -52,8 +52,8 @@ printf(atoi("42"))
     *Returns the integer value immediately greater to *n*, converted to double.*
 
 ```C
-printf(ceil(41.73))
-> 42.0
+sprintf(ceil(41.73))
+> "42.0"
 ```
 
 * **char()**
@@ -65,8 +65,8 @@ printf(ceil(41.73))
    *Returns the value of n, converted to char.*
 
 ```C
-printf(char(42))
-> '*'
+sprintf(char(42))
+> "*"
 ```
 
 * **cos()**
@@ -78,7 +78,7 @@ printf(char(42))
    *Returns the value of the cosine of n. In radians.*
 
 ```C
-printf(cos(3.14))
+cos(3.14)
 > -1.0
 ```
 
