@@ -26,8 +26,8 @@ abs(-42)
     *Returns the value of string s, as a real number.*
 
 ```C
-sprintf(atof("4.2"))
-> "4.2"
+atof("4.2")
+> 4.2
 ```
 
 * **atoi()**
@@ -39,8 +39,8 @@ sprintf(atof("4.2"))
     *Returns the value of string s, as a real number.*
 
 ```C
-sprintf(atoi("42"))
-> "42"
+atoi("42")
+> 42
 ```
 
 * **ceil()**
@@ -52,8 +52,8 @@ sprintf(atoi("42"))
     *Returns the integer value immediately greater to *n*, converted to double.*
 
 ```C
-sprintf(ceil(41.73))
-> "42.0"
+ceil(41.73)
+> 42.0
 ```
 
 * **char()**
@@ -65,8 +65,8 @@ sprintf(ceil(41.73))
    *Returns the value of n, converted to char.*
 
 ```C
-sprintf(char(42))
-> "*"
+char(42)
+> '*'
 ```
 
 * **cos()**
