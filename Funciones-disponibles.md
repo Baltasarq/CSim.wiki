@@ -66,7 +66,7 @@ ceil(41.73)
 
 ```C
 char(42)
-> '*'
+> '*' (0x2a)
 ```
 
 * **cos()**
@@ -91,7 +91,7 @@ cos(3.14)
     *Returns the value of *n* converted to double.*
 
 ```C
-printf(double('*'))
+double('*')
 > 42.0
 ```
 
@@ -104,7 +104,7 @@ printf(double('*'))
     *Returns the value of **e** to the nth power.*
 
 ```C
-printf(exp(1))
+exp(1)
 > 2.72
 ```
 
@@ -117,7 +117,7 @@ printf(exp(1))
     *Returns the integer value immediately inferior to n, converted to double.*
 
 ```C
-printf(floor(42.73))
+floor(42.73)
 > 42.0
 ```
 * **fmod()**
@@ -129,7 +129,7 @@ printf(floor(42.73))
     *Returns the modulo of dividing n1 by n2.*
 
 ```C
-printf(fmod(10, 3))
+fmod(10, 3)
 > 1.0
 ```
 
@@ -142,7 +142,7 @@ printf(fmod(10, 3))
     *Deletes the memory reserved for the dynamic memory in position n. It always returns zero.*
 
 ```C
-int * ptr = malloc(4*sizeof(int));
+int * ptr = malloc(4*sizeof(int))
 > 0x0e
 free(ptr)
 > 0x00
@@ -157,7 +157,7 @@ free(ptr)
     *Returns the value of n, truncated to an int.*
 
 ```C
-printf(int(42.89))
+int(42.89)
 > 42
 ```
 
@@ -170,8 +170,8 @@ printf(int(42.89))
     *Returns the 10-based logarithm of n.*
 
 ```C
-printf(log10(100))
-> 2
+log10(100)
+> 2.0
 ```
     
 * **log()**
@@ -183,7 +183,7 @@ printf(log10(100))
     *Returns the logarithm of n.*
 
 ```C
-printf(log(1))
+log(1)
 > 0
 ```
 
@@ -198,8 +198,10 @@ printf(log(1))
 ```C
 char * s = malloc(10)
 > 0x04
-s[0] = 'a'
-> 'a'
+s[0] = '*'
+> 'a' (0x2a)
+free(s)
+> 0x0
 ```
 
 * **pow()**
@@ -213,22 +215,22 @@ s[0] = 'a'
 
 ```C
 pow(42, 0)
-> 1
+> 1.0
 ```
 
-* **sprintf()**
+* **printf()**
 
-    sprintf(s, v...)
-    sprintf(v)
+    printf(s, v...)
+    printf(v)
 
     Convierte el valor dado *v* en una cadena, según el formato dado en *s*, si es dado.
 
     *Converts the value of v in a string, following the format given in s, provided its given.*
 
 ```C
-sprintf(42)
+printf(42)
 > "42"
-sprintf("%d: el sentido de la vida, de todo...", 42)
+printf("%d: el sentido de la vida, de todo...", 42)
 > "42: el sentido de la vida, de todo..."
 ```
 
@@ -241,7 +243,7 @@ sprintf("%d: el sentido de la vida, de todo...", 42)
     *Returns a pseudo-aleatory value between 0.0 and 1.0.*
 
 ```C
-printf(rand())
+rand()
 > 0.42
 ```
 
@@ -254,7 +256,7 @@ printf(rand())
     *Returns the sine value of n, in radians.*
 
 ```C
-printf(sin(0))
+sin(0)
 > 0
 ```
 
@@ -267,7 +269,7 @@ printf(sin(0))
     *Returns the size in bytes of a variable or type v.*
 
 ```C
-printf(sizeof(char))
+sizeof(char)
 > 1
 ```
 
@@ -280,7 +282,7 @@ printf(sizeof(char))
     *Returns the square root of n.*
 
 ```C
-printf(sqrt(4))
+sqrt(4)
 > 2.0
 ```
 
@@ -294,9 +296,9 @@ printf(sqrt(4))
 
 ```C
 srand(42)
-> 0x66
-printf(rand())
-> 0.91
+> 0x2a
+rand()
+> 0.42
 ```
 
 * **strcat()**
@@ -373,7 +375,7 @@ strlen("Hola")
     *Returns the tangent value of n, in radians.*
 
 ```C
-printf(tan(0))
+tan(0)
 > 0
 ```
 
@@ -431,7 +433,7 @@ delete v
     *Returns the type of a variable or a literal value.*
 
 ```C
-printf(typeof(42))
+typeof(42)
 > int
 ```
 
@@ -444,8 +446,6 @@ printf(typeof(42))
     *Always returns 0.*
 
 ```C
-printf(zero())
+zero()
 > 0
 ```
-
-
