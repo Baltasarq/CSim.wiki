@@ -7,3 +7,4 @@
 * [[Punteros]] (*[[Pointers|Punteros]]*)
 * [[Referencias]] (*[[References|Referencias]]*)
 * [[Funciones disponibles]] (*[[Available functions|Funciones-disponibles]]*)
+* [[Variables disponibles]] (*[[Available variables|Variables-disponibles]]*)
