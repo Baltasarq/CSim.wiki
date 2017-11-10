@@ -242,6 +242,7 @@ delete v
 * **printf()**
 
     printf(s, v...)
+
     printf(v)
 
     Convierte el valor dado *v* en una cadena, según el formato dado en *s*, si es dado.
@@ -250,9 +251,10 @@ delete v
 
 ```C
 printf(42)
-> 42
-printf("%d: el sentido de la vida, de todo...", 42)
-> 42: el sentido de la vida, de todo...
+42> 2
+printf("%d: el sentido de la vida, de todo...\n", 42)
+42: el sentido de la vida, de todo...
+> 38
 ```
 
 * **fgets()**
