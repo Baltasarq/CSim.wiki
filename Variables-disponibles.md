@@ -1,5 +1,7 @@
 La librería de **CSim** también dispone de ciertas variables predefinidas.
 
+*The **CSim** library does also support certain predefined variables*.
+
 - **stdin**: **int** == 0
 
     Guarda el índice de archivo para la entrada estándar.
